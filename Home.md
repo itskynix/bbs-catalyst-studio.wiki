@@ -1,6 +1,6 @@
 # BBS CS (Catalyst Studio) Documentation
 
-Welcome to the official documentation and knowledge base for **BBS Catalyst Studio (BBS CS)** — an advanced, standalone machinima and video production mod for **Fabric 1.20.4**, evolved from Blockbuster Studio (BBS) and BBS FS.
+Welcome to the official documentation and knowledge base for **BBS CS (Catalyst Studio)** — an advanced, standalone machinima and video production mod for **Fabric 1.20.4**, evolved from Blockbuster Studio (BBS) and BBS FS.
 
 BBS CS transforms Minecraft into a complete in-engine digital film studio, bridging gameplay capture, multi-track timeline editing, pro optical camera dynamics, and production-grade export pipelines.
 
