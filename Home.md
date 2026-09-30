@@ -8,13 +8,13 @@ BBS CS transforms Minecraft into a complete in-engine digital film studio, bridg
 
 ## 📚 Quick Navigation
 
-* [Getting Started & Installation](Getting-Started-%26-Installation)
-* [Catalyst NLE Timeline Workspace](Catalyst-NLE-Timeline)
-* [Pro Optics & Camera Suite](Pro-Optics-Camera-Suite)
-* [Audio Engine & Soxr Resampling](Audio-Engine)
-* [Deliver Pipeline & Hardware Encoding](Deliver-Pipeline)
-* [Replay LOD & Performance Architecture](Performance-Optimizations)
-* [Release Notes / Changelog (C1.0)](Release-C1.0)
+* [[Getting Started & Installation]]
+* [[Catalyst Editor]]
+* [[Pro Camera & Future Features]]
+* [[Audio Engine]]
+* [[New Render & Delivery Pipeline]]
+* [[Performance & Optimizations]]
+* [[Release C1.0]]
 
 ---
 
