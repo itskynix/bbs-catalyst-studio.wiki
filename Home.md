@@ -1,4 +1,4 @@
-# BBS Catalyst Studio (BBS CS) Documentation
+# BBS CS (Catalyst Studio) Documentation
 
 Welcome to the official documentation and knowledge base for **BBS Catalyst Studio (BBS CS)** — an advanced, standalone machinima and video production mod for **Fabric 1.20.4**, evolved from Blockbuster Studio (BBS) and BBS FS.
 
