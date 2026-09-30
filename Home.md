@@ -15,7 +15,6 @@ BBS CS transforms Minecraft into a complete in-engine digital film studio, bridg
 * [[Deliver-Pipeline|Deliver Pipeline & Hardware Encoding]]
 * [[Performance-Optimizations|Replay LOD & Performance Architecture]]
 * [[Release-C1.0|Release Notes / Changelog (C1.0)]]
-
 ---
 
 ## 🎬 Core Architecture Highlights
