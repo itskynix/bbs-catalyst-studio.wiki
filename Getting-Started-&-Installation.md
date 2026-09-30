@@ -28,6 +28,7 @@ Ensure your game client meets the following environment specifications:
 The **Deliver Pipeline** and **Lossless Soxr Audio** features require an accessible FFmpeg executable installed on your system PATH:
 
 * **Windows:** Download FFmpeg essentials build, extract the archive, and add the `bin` folder path to your System Environment Variables (`PATH`).
-* **macOS:** Install using Homebrew:
-  ```bash
-  brew install ffmpeg
+* **macOS:** Install using Homebrew (`brew install ffmpeg`).
+* **Linux:** Install via your package manager (`sudo apt install ffmpeg`).
+
+After installing, verify functionality inside Minecraft via **Studio Settings > Deliver Pipeline**.
