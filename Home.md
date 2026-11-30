@@ -15,6 +15,10 @@ BBS CS transforms Minecraft into a complete in-engine digital film studio, bridg
 * [[New Render & Delivery Pipeline]]
 * [[Performance & Optimizations]]
 * [[Release C1.0]]
+* [[Release C1.1]]
+* [[Release C1.2]]
+* [[Release C1.3]]
+* [[Release C1.4]]
 
 ---
 
