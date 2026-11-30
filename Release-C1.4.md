@@ -34,4 +34,5 @@ Welcome to the **C1.4** update of **BBS CS (Catalyst Studio)** — a full editin
 ## ⚖️ Credits & Acknowledgments
 * **Original Blockbuster Mod (BBS):** [McHorse](https://modrinth.com/mod/bbs-mod)
 * **BBS FS Port & Codebase:** [Wemppy](https://modrinth.com/mod/bbs-fs)
+* **Dynamic Lighting:** Based on irlight by **qualett** (MIT License)
 * **BBS CS (Catalyst Studio):** Developed by **Kynix** & **iamnullman**
